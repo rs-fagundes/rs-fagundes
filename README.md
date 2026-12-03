@@ -1,32 +1,25 @@
 # Hi, I'm Rafael 👋
 
-**Data & Growth Analyst** in Madrid 🇪🇸. I turn marketing, product and customer data into decisions with SQL, Python and Looker.
-15 years in data at **[eduki](https://eduki.com)**, **Nestlé**, **Dell Technologies**, **Samsung** and **HP**, across Brazil, the US, LATAM, Portugal and Spain.
+**Senior Data Analyst, Marketing Measurement** in Madrid 🇪🇸.
+I help marketing teams decide where the next euro goes.
 
-## 📊 What I work on
+15 years in data at **[eduki](https://eduki.com)**, **Nestlé** and **Dell Technologies**.
 
-- 📈 **Growth analytics:** acquisition, retention, funnels, cohorts and LTV
-- 🧪 **Experimentation:** A/B testing and incrementality
-- 🎯 **Measurement:** attribution, MMM, forecasting and GA4
-- 🛠️ **Analytics engineering:** BigQuery models and dashboards people use
+## 📊 What I do
+
+- 🧪 Incrementality: geo tests and holdouts
+- 🎯 Attribution and MMM
+- 💶 Budget decisions: incremental CAC and payback
 
 ## 🏆 Selected results
 
-- 🔬 Ran **eduki's first geo incrementality test**: Paid Search new buyers cost **~20% less** than assumed.
-- 🔍 Found a multi-touch attribution gap affecting **~$250M** in yearly ad spend at **Dell**.
-- 🍪 Cut third-party cookie dependency by **70%** in three quarters with a first-party audience hub.
-- 🎯 Raised LinkedIn ABM audience match from **65% to 90%+** with 6sense: **+1,760%** paid social pipeline (Game Changer award 🏅).
-- 📉 Global dashboards at **Nestlé**: **-40%** reporting time for 20+ digital managers.
+- 🔬 Geo test on Google PMax: **-20.5%** new buyers when paused
+- 🔍 Found an attribution gap on **~$250M** of yearly ad spend at Dell
+- 🎯 LinkedIn ABM audience match from **65% to 90%+** with 6sense
 
 ## 🧰 Tools
 
-`SQL` · `BigQuery` · `Python` · `Looker` · `Power BI` · `Tableau` · `Databricks` · `GA4` · `Meta Ads` · `Google Ads` · `Salesforce Marketing Cloud`
-
-## 🌍 About me
-
-- 💻 Computer Science background: started as a developer, moved into data in 2011.
-- ✍️ I write about analytics on [Medium](https://rsfagundes.medium.com).
-- 🗣️ Portuguese · English · Spanish
+`SQL` · `BigQuery` · `Python` · `Meridian` · `GeoLift` · `Looker Studio` · `GA4`
 
 ## 📫 Contact
 
