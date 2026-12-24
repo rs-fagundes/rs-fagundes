@@ -2,7 +2,7 @@
 
 **Senior Data Analyst, Marketing Measurement | Incrementality, Attribution & MMM**
 
-Madrid 🇪🇸 · I help leaders see where growth really comes from.
+I help leaders see where growth really comes from.
 
 15+ years in marketing analytics, measurement and growth at **[eduki](https://eduki.com)**, **Nestlé** and **Dell Technologies**. I build measurement frameworks from scratch and turn results into decisions on budget and customer acquisition.
 
