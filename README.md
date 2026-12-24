@@ -4,7 +4,7 @@
 
 I help leaders see where growth really comes from.
 
-15+ years in marketing analytics, measurement and growth at **[eduki](https://eduki.com)**, **Nestlé** and **Dell Technologies**. I build measurement frameworks from scratch and turn results into decisions on budget and customer acquisition.
+15+ years in marketing analytics, measurement and growth at **eduki**, **Nestlé** and **Dell Technologies**. I build measurement frameworks from scratch and turn results into decisions on budget and customer acquisition.
 
 ## 🏆 Key achievements
 
